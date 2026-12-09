@@ -1,0 +1,22 @@
+baseURL = "https://caliwoo.github.io/ai-creative-news/"
+locale = "es-PA"
+languageCode = "es"
+defaultContentLanguage = "es"
+title = "AI CREATIVE NEWS · Boletín diario"
+enableRobotsTXT = true
+canonifyURLs = true
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+enableGitInfo = false
+
+[pagination]
+  pagerSize = 1000
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  description = "Boletín diario de Cali sobre IA creativa: video, imagen, mundos 3D y música generados con IA, con edición en audio."
+  audioBase = "https://caliwoo.github.io/cali-audio/ai-creative-news/"
+
+[permalinks]
+  digest = "/:filename/"

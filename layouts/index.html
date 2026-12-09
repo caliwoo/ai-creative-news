@@ -1,0 +1,7 @@
+{{ define "main" }}
+  {{ with (index .Site.RegularPages.ByDate.Reverse 0) }}
+    {{ partial "digest.html" . }}
+  {{ else }}
+    <p class="empty">Todavía no hay ediciones publicadas.</p>
+  {{ end }}
+{{ end }}
